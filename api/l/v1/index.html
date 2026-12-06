@@ -8,8 +8,7 @@
 	</head>
 	<body>
 		<noscript>
-			<p>错误：无法使用JavaScript。</p>
-			<p>此页面需要JavaScript才能工作。</p>
+			<p>错误：无法使用JavaScript。</p><p>此页面需要JavaScript才能工作。</p>
 		</noscript>
 		<div id="a"></div>
 		<script>
@@ -30,7 +29,7 @@
 			} else if (!d || !k) {
 				document.getElementById('a').innerHTML = e;
 			} else {
-				fetch('/api/l/v1/database/' + encodeURIComponent(d) + '.json', { cache: 'no-store' })
+				fetch('./database/' + encodeURIComponent(d) + '.json', { cache: 'no-store' })
 					.then(function (res) {
 						if (!res.ok) throw new Error('HTTP ' + res.status);
 						return res.json();
